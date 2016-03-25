@@ -20,7 +20,6 @@ sentenceは，埋め込み段階ではデータストアのみからなる．ま
 | :---: | :--- |
 | 改行 | `\n` |
 | コメント | `# ...` |
-| 代入 | `path = expr` |
 | whileループ | `while expr sentence* end` |
 | if文 | `if expr sentence* else sentence* end` |
 
@@ -36,6 +35,7 @@ sentenceは，埋め込み段階ではデータストアのみからなる．ま
 | ブロック | 20 | `block sentence* end` |
 | 関数 | 20 | `fun(args, ...) sentence* end`|
 | 変数 | 0 |` hogehoge` |
+| 代入 | 300 | `a = expr` |
 | 呼出 | 30 | `hoge(foo, bar)` |
 | eval | 40 | `%expr` |
 | 足し引き | 100 | `a + 30` |
